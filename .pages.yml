@@ -1,9 +1,456 @@
+# Pages CMS settings for The Narrow Fairway website (https://app.pagescms.org).
+# It turns content/content.json into a simple form. Every save is a GitHub commit,
+# and Cloudflare rebuilds the live site from it in about a minute.
+# Technical settings (image sizes, form switches) are left out on purpose:
+# build.mjs fills them in, so they cannot be broken from the editor.
+
+media:
+  - name: images
+    label: Photos
+    input: site/media/img
+    output: media/img
+    categories: [image]
+    rename: safe
+  - name: videos
+    label: Videos
+    input: site/media/video
+    output: media/video
+    categories: [video]
+    rename: safe
+
 content:
-  - name: test
-    label: Test
+  - name: website
+    label: Website wording and photos
     type: file
-    path: data.json
+    path: content/content.json
     format: json
     fields:
-      - name: title
-        type: string
+
+      - name: hero
+        label: Top of the homepage
+        type: object
+        fields:
+          - name: headline
+            label: Big title
+            type: string
+            required: true
+          - name: lede
+            label: Short introduction under the video
+            type: text
+          - name: eyebrow
+            label: Small line above the title (not shown at the moment)
+            type: string
+
+      - name: facts
+        label: Quick facts (the short Who / When / Where list near the top)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{label}"
+        fields:
+          - name: label
+            label: Label
+            type: string
+          - name: value
+            label: Text
+            type: string
+
+      - name: experience
+        label: The Experience section
+        type: object
+        fields:
+          - name: heading
+            label: Heading
+            type: string
+          - name: intro
+            label: Introduction
+            type: text
+          - name: steps
+            label: Steps of the week
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{title}"
+            fields:
+              - name: title
+                label: Step title
+                type: string
+              - name: text
+                label: Step text
+                type: text
+
+      - name: purpose
+        label: Our Purpose section
+        type: object
+        fields:
+          - name: heading
+            label: Heading
+            type: string
+          - name: mission
+            label: Mission paragraph
+            type: text
+          - name: generationsHeading
+            label: Younger and older heading
+            type: string
+          - name: generations
+            label: Younger and older paragraph
+            type: text
+          - name: nameEyebrow
+            label: Small label above the name heading
+            type: string
+          - name: nameHeading
+            label: Name heading
+            type: string
+          - name: nameText
+            label: Why the name paragraph
+            type: text
+          - name: primaryReference
+            label: Scripture reference
+            type: string
+          - name: quotation
+            label: Scripture text (optional, shown under the name paragraph)
+            type: text
+          - name: translation
+            label: Bible translation of that text (for example ESV)
+            type: string
+          - name: faithWelcome
+            label: Faith welcome paragraph
+            type: text
+
+      - name: season
+        label: Season at a glance section
+        type: object
+        fields:
+          - name: heading
+            label: Heading
+            type: string
+          - name: intro
+            label: Introduction
+            type: text
+          - name: rows
+            label: Rows (When, Where, Cost and so on)
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{label}"
+            fields:
+              - name: label
+                label: Label
+                type: string
+              - name: confirmed
+                label: Text shown on the site
+                type: text
+              - name: pending
+                label: Still to confirm (private note, not shown on the site)
+                type: string
+
+      - name: quote
+        label: Quote band (Justin's quote)
+        type: object
+        fields:
+          - name: text
+            label: Quote
+            type: text
+          - name: name
+            label: Who said it
+            type: string
+          - name: role
+            label: Their role
+            type: string
+          - name: image
+            label: Background photo
+            type: object
+            fields:
+              - name: src
+                label: Photo
+                type: image
+                options:
+                  media: images
+              - name: alt
+                label: Photo description for blind visitors
+                type: string
+
+      - name: founders
+        label: Founders section
+        type: object
+        fields:
+          - name: heading
+            label: Heading
+            type: string
+          - name: intro
+            label: Introduction
+            type: text
+          - name: people
+            label: Founders
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{name}"
+            fields:
+              - name: name
+                label: Name
+                type: string
+              - name: role
+                label: Role line under the name
+                type: string
+              - name: initials
+                label: Initials (shown when there is no photo)
+                type: string
+              - name: photo
+                label: Portrait
+                type: object
+                fields:
+                  - name: src
+                    label: Photo (leave empty to show the initials)
+                    type: image
+                    options:
+                      media: images
+                  - name: alt
+                    label: Photo description for blind visitors
+                    type: string
+              - name: bio
+                label: Bio paragraphs
+                type: text
+                list: true
+
+      - name: faqs
+        label: FAQs
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{q}"
+        fields:
+          - name: q
+            label: Question
+            type: string
+          - name: a
+            label: Answer
+            type: text
+
+      - name: finalizing
+        label: Details still being finalized section
+        type: object
+        fields:
+          - name: heading
+            label: Heading
+            type: string
+          - name: intro
+            label: Introduction
+            type: text
+          - name: items
+            label: Items (remove them all to hide this section)
+            type: string
+            list: true
+
+      - name: closing
+        label: Come as you are (closing band)
+        type: object
+        fields:
+          - name: heading
+            label: Heading
+            type: string
+          - name: text
+            label: Paragraph
+            type: text
+          - name: quote
+            label: Quote above the heading
+            type: object
+            fields:
+              - name: text
+                label: Quote (leave empty to hide it)
+                type: text
+              - name: name
+                label: Who said it
+                type: string
+
+      - name: register
+        label: Registration page
+        type: object
+        fields:
+          - name: heading
+            label: Heading
+            type: string
+          - name: intro
+            label: Introduction
+            type: text
+          - name: reminders
+            label: Reminders beside the form
+            type: text
+            list: true
+          - name: privacyNote
+            label: Privacy note under the form
+            type: text
+          - name: successLive
+            label: Message after a successful signup
+            type: text
+          - name: underAge
+            label: Message for anyone under 16
+            type: text
+          - name: youthNote
+            label: Note for ages 16 to 17
+            type: text
+
+      - name: cta
+        label: Button wording
+        type: object
+        fields:
+          - name: register
+            label: Register button
+            type: string
+            required: true
+          - name: submit
+            label: Form submit button
+            type: string
+            required: true
+
+      - name: org
+        label: Organization name and contact
+        type: object
+        fields:
+          - name: name
+            label: Organization name
+            type: string
+            required: true
+          - name: descriptor
+            label: Line under the name
+            type: string
+          - name: region
+            label: Region (full)
+            type: string
+          - name: regionShort
+            label: Region (short)
+            type: string
+          - name: organizerEmail
+            label: Contact email shown on the site
+            type: string
+
+      - name: media
+        label: Photos and videos
+        type: object
+        fields:
+          - name: heroVideo
+            label: Top video (MP4, keep it under about 10 MB)
+            type: object
+            fields:
+              - name: src
+                label: Video
+                type: file
+                options:
+                  media: videos
+          - name: heroPoster
+            label: Top still image, computer (shown while the video loads)
+            type: object
+            fields:
+              - name: src
+                label: Photo
+                type: image
+                options:
+                  media: images
+          - name: heroPosterMobile
+            label: Top still image, phone
+            type: object
+            fields:
+              - name: src
+                label: Photo
+                type: image
+                options:
+                  media: images
+          - name: courseVideo
+            label: Experience section video
+            type: object
+            fields:
+              - name: src
+                label: Video (MP4)
+                type: file
+                options:
+                  media: videos
+              - name: poster
+                label: Still image shown while it loads
+                type: image
+                options:
+                  media: images
+          - name: generations
+            label: Our Purpose photo (younger and older)
+            type: object
+            fields:
+              - name: src
+                label: Photo
+                type: image
+                options:
+                  media: images
+              - name: alt
+                label: Photo description for blind visitors
+                type: string
+          - name: fairwayBand
+            label: Scripture band background
+            type: object
+            fields:
+              - name: src
+                label: Photo
+                type: image
+                options:
+                  media: images
+          - name: season
+            label: Season at a glance photo
+            type: object
+            fields:
+              - name: src
+                label: Photo
+                type: image
+                options:
+                  media: images
+              - name: alt
+                label: Photo description for blind visitors
+                type: string
+          - name: closingBand
+            label: Come as you are background
+            type: object
+            fields:
+              - name: src
+                label: Photo
+                type: image
+                options:
+                  media: images
+          - name: registerAside
+            label: Registration page photo
+            type: object
+            fields:
+              - name: src
+                label: Photo
+                type: image
+                options:
+                  media: images
+              - name: alt
+                label: Photo description for blind visitors
+                type: string
+
+      - name: privacy
+        label: Privacy page
+        type: object
+        fields:
+          - name: heading
+            label: Heading
+            type: string
+          - name: updated
+            label: Last updated date
+            type: string
+          - name: sections
+            label: Sections
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{h}"
+            fields:
+              - name: h
+                label: Section heading
+                type: string
+              - name: p
+                label: Paragraphs (write {contact} where the email link should go)
+                type: text
+                list: true
