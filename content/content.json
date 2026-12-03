@@ -1,0 +1,364 @@
+{
+  "_readme": "Edit this file to change site wording, logistics, and media. Anything not confirmed yet goes in the `finalizing.items` list, which appears as one section near the end of the homepage. After editing, run: node build.mjs",
+  "prototype": {
+    "showBanner": false,
+    "bannerShort": "Registration is a demonstration only.",
+    "bannerText": "Prototype preview. Registration on this site is a demonstration, and some season details are still being finalized.",
+    "versionLabel": "Version 2",
+    "formLive": true
+  },
+  "org": {
+    "name": "The Narrow Fairway",
+    "descriptor": "Christian Men’s Golf Brotherhood",
+    "region": "Northwest Ohio and Southeast Michigan",
+    "regionShort": "NW Ohio & SE Michigan",
+    "logo": null,
+    "organizerEmail": "narrowfairwaygolf@gmail.com",
+    "privacyUrl": "privacy/index.html",
+    "socialLinks": []
+  },
+  "cta": {
+    "register": "Register for the Society",
+    "submit": "Submit registration"
+  },
+  "hero": {
+    "eyebrow": "Christian Men’s Golf Brotherhood · Northwest Ohio & Southeast Michigan",
+    "headline": "A round of golf. A place to belong.",
+    "lede": "Weekly summer golf, fellowship, a shared meal, and a speaker for men ages 16 and up. New golfers are welcome, and so are men who are exploring Christianity.",
+    "secondaryLink": null
+  },
+  "facts": [
+    {
+      "label": "Who",
+      "value": "Men ages 16 and up"
+    },
+    {
+      "label": "Where",
+      "value": "Northwest Ohio & Southeast Michigan"
+    },
+    {
+      "label": "When",
+      "value": "Weekly, Memorial Day to mid‑August"
+    },
+    {
+      "label": "Welcome",
+      "value": "New golfers and men exploring faith"
+    }
+  ],
+  "experience": {
+    "heading": "What a week looks like",
+    "intro": "Each summer week the society gathers at a golf course in the region. No handicap or polished swing is needed.",
+    "steps": [
+      {
+        "title": "Nine holes",
+        "text": "Play nine holes in a small group, at whatever level you play today."
+      },
+      {
+        "title": "Fellowship",
+        "text": "Time to talk, laugh, and get to know men of different ages, on the course and off it."
+      },
+      {
+        "title": "A planned meal",
+        "text": "Share a planned meal together, with time to keep the conversation going."
+      },
+      {
+        "title": "A speaker",
+        "text": "Listen to a speaker as part of each week’s gathering."
+      }
+    ],
+    "timingNote": null
+  },
+  "purpose": {
+    "heading": "Brotherhood that lasts beyond the round",
+    "mission": "We use the game of golf to build meaningful Christian brotherhood across all ages in Northwest Ohio and Southeast Michigan. Through golf, fellowship, and discipleship, we want to connect men with one another, strengthen their relationship with Christ, and build lasting communities of faith.",
+    "generationsHeading": "Younger and older, side by side",
+    "generations": "Groups are meant to connect younger and older men, so men at different stages of life share the same fairway.",
+    "nameHeading": "Why “the narrow fairway”",
+    "nameText": "The name comes from Matthew 7:13–14, where Jesus speaks of the narrow gate and the narrow road that leads to life. Every golfer knows the work of staying on the fairway. We want to walk that narrower path together, and help each other stay on it.",
+    "primaryReference": "Matthew 7:13–14",
+    "quietReference": null,
+    "quotation": null,
+    "translation": null,
+    "faithWelcome": "You don’t need to belong to a church or have your faith figured out to join. The society is openly Christian, and men who are curious or exploring are welcome.",
+    "nameEyebrow": "The name"
+  },
+  "season": {
+    "heading": "The season at a glance",
+    "intro": "Here is what is confirmed for the first season.",
+    "rows": [
+      {
+        "label": "When",
+        "confirmed": "Weekly through the summer, from Memorial Day to mid‑August.",
+        "pending": "Year and exact dates",
+        "value": null
+      },
+      {
+        "label": "Where",
+        "confirmed": "Rotating golf courses across Northwest Ohio and Southeast Michigan.",
+        "pending": "Course list",
+        "value": null
+      },
+      {
+        "label": "Commitment",
+        "confirmed": "Members are expected to commit to the weekly gatherings for the season.",
+        "pending": null,
+        "value": null
+      },
+      {
+        "label": "Who can join",
+        "confirmed": "Men ages 16 and up. Beginners and men exploring Christianity are welcome.",
+        "pending": "Arrangements for members aged 16–17",
+        "value": null
+      },
+      {
+        "label": "Cost",
+        "confirmed": "There is a cost to take part, and you pay for your round of golf at the course.",
+        "pending": "Amount and what it includes",
+        "value": null
+      }
+    ]
+  },
+  "founders": {
+    "heading": "The men starting the society",
+    "intro": "Golf, faith, and friendship have shaped both of their lives. Here’s why they’re starting The Narrow Fairway.",
+    "people": [
+      {
+        "name": "Joel Drees",
+        "role": "Founder · Student, The Ohio State University",
+        "initials": "JD",
+        "photo": {
+          "src": "media/img/founder-joel.jpg",
+          "width": 800,
+          "height": 1000,
+          "alt": "Joel Drees in a dark suit and green tie, standing on a golf course at dusk."
+        },
+        "bio": [
+          "Joel Drees is a Finance major at The Ohio State University, an Evans Scholar, and a member of the Entrepreneurship and Innovation Scholars program. As a founder of The Narrow Fairway, Joel is driven by a desire to share the impact that faith, fellowship, and service have had on his own life.",
+          "Since coming to college, his involvement with St. Paul’s Outreach has shown him the transformative power of authentic Christian community. Through meaningful friendships, mentorship, and shared faith, he has experienced firsthand how strong relationships can challenge people to grow spiritually and become better versions of themselves.",
+          "His years of caddying as an Evans Scholar at Inverness Club and Muirfield Village have also shaped his appreciation for service, humility, and the relationships built through golf. Joel hopes to bring these experiences together through The Narrow Fairway, creating a brotherhood where men build lasting friendships, hold one another accountable, and pursue a deeper relationship with Christ."
+        ]
+      },
+      {
+        "name": "Justin Pollock",
+        "role": "Founder · PGA Class A Professional",
+        "initials": "JP",
+        "photo": null,
+        "bio": [
+          "Justin Pollock is a PGA Class A Professional with over 20 years of experience serving prestigious golf clubs throughout the Midwest, including Sylvania Country Club, Country Club of Detroit, Glen View Club, Toledo Country Club, and LochenHeath Golf Club.",
+          "As a founder of The Narrow Fairway, Justin brings his passion for golf, mentorship, and building meaningful relationships to a brotherhood centered on Christ. He believes golf is a powerful vehicle for developing character, strengthening friendships, and growing in faith, with the ultimate goal of bringing men closer to God and one another through the game."
+        ]
+      }
+    ],
+    "placeholderSlots": 2
+  },
+  "faqs": [
+    {
+      "q": "I’m new to golf. Can I still join?",
+      "a": "Yes. Complete beginners are welcome. You don’t need a handicap or any playing experience, and the registration form has an option for men who are new to golf."
+    },
+    {
+      "q": "I’m not sure what I believe. Am I welcome?",
+      "a": "Yes. The Narrow Fairway is openly a Christian brotherhood, but you don’t need church membership or settled faith to take part. Men exploring Christianity are welcome."
+    },
+    {
+      "q": "Do I need a golf handicap?",
+      "a": "No. If you know your handicap you can share it on the form. If you don’t have one, choose “I don’t have a handicap / I’m new to golf.”"
+    },
+    {
+      "q": "How often does the society meet?",
+      "a": "Weekly through the summer, from Memorial Day to mid‑August, and members are expected to commit to the weekly gatherings. The weekday, times, and season dates are still being finalized."
+    },
+    {
+      "q": "Where do we play?",
+      "a": "At rotating golf courses across Northwest Ohio and Southeast Michigan. The course list is still being finalized."
+    },
+    {
+      "q": "What does it cost?",
+      "a": "There will be a cost to take part. The amount and what it covers are still being finalized. Registering on this website does not involve any payment."
+    },
+    {
+      "q": "How do I pay for golf?",
+      "a": "Golf is paid for at the course. No payments are taken on this website."
+    },
+    {
+      "q": "How old do I need to be?",
+      "a": "The society is for men ages 16 and up. Arrangements for members aged 16–17 are still being confirmed."
+    },
+    {
+      "q": "What happens after I register?",
+      "a": "The organizers will contact you by email with next steps. Registering tells them you’re interested; it doesn’t assign you to a group or reserve a tee time."
+    }
+  ],
+  "finalizing": {
+    "heading": "Details still being finalized",
+    "intro": "The organizers are setting the details below for the first season. Register for the Society and they’ll share them with you by email.",
+    "items": [
+      "Season year and exact dates",
+      "Weekday and start time for the weekly gatherings",
+      "Which golf courses are on the rotation",
+      "Cost, and what it includes",
+      "How small groups will be arranged",
+      "Arrangements for members aged 16–17"
+    ]
+  },
+  "closing": {
+    "heading": "Come as you are",
+    "text": "Whether you’ve played for decades or never held a club, there’s a place for you here. Register, and the organizers will be in touch by email.",
+    "quote": {
+      "text": "If you want to know a man, take him out on the golf course.",
+      "name": "Donald Ross"
+    }
+  },
+  "register": {
+    "heading": "Register for the Society",
+    "intro": "Tell us a little about yourself and the organizers will contact you by email with next steps. It takes about two minutes.",
+    "reminders": [
+      "The society meets weekly through the summer, and members are expected to commit to each week.",
+      "There is a cost to take part. Golf is paid for at the course, not on this website.",
+      "Registering does not assign you to a group or reserve a tee time."
+    ],
+    "privacyNote": "The organizers will use these details to contact you about The Narrow Fairway and to plan groups and locations. We don’t ask for payment details, your address, or your faith background.",
+    "successLive": "Registration received. We’ll contact you by email with next steps.",
+    "underAge": "Thanks for your interest. The Narrow Fairway is for men ages 16 and up, so we can’t take a registration yet. We’d love to hear from you once you turn 16.",
+    "youthNote": "Arrangements for members aged 16–17 are still being confirmed. You can still register."
+  },
+  "media": {
+    "heroVideo": {
+      "src": "media/video/hero-loop.mp4",
+      "status": "Prototype edit from supplied footage — pending approval"
+    },
+    "heroPoster": {
+      "src": "media/img/hero-poster.jpg",
+      "width": 960,
+      "height": 540,
+      "alt": ""
+    },
+    "heroPosterMobile": {
+      "src": "media/img/hero-poster-mobile.jpg",
+      "width": 720,
+      "height": 540,
+      "alt": ""
+    },
+    "fellowship": {
+      "src": "media/img/fellowship.jpg",
+      "width": 960,
+      "height": 540,
+      "alt": "Two golfers talking and gesturing on a tee box on a sunny day."
+    },
+    "generations": {
+      "src": "media/img/brotherhood.jpg",
+      "width": 1600,
+      "height": 904,
+      "alt": "Two golfers sharing a fist bump and a laugh on a sunny tee box."
+    },
+    "courseWalk": {
+      "src": "media/img/course-walk.jpg",
+      "width": 960,
+      "height": 540,
+      "alt": "Two golfers carrying their bags across a fairway in evening light."
+    },
+    "registerAside": {
+      "src": "media/img/closing.jpg",
+      "width": 960,
+      "height": 540,
+      "alt": "Two golfers with their bags on a fairway, talking."
+    },
+    "closing": {
+      "src": "media/img/closing.jpg",
+      "width": 960,
+      "height": 540,
+      "alt": ""
+    },
+    "courseVideo": {
+      "src": "media/video/course-loop.mp4",
+      "poster": "media/img/course-poster.jpg",
+      "width": 960,
+      "height": 540,
+      "alt": "",
+      "status": "Prototype edit from supplied footage — pending approval"
+    },
+    "fairwayBand": {
+      "src": "media/img/fairway-band.jpg",
+      "width": 960,
+      "height": 540,
+      "alt": ""
+    },
+    "closingBand": {
+      "src": "media/img/closing-ross.jpg",
+      "width": 1600,
+      "height": 877,
+      "alt": ""
+    },
+    "season": {
+      "src": "media/img/season-swing.jpg",
+      "width": 1600,
+      "height": 896,
+      "alt": "A golfer finishing his swing on a tree-lined fairway in evening light."
+    }
+  },
+  "quote": {
+    "text": "Golf should be easier to understand, more welcoming to enter, and more rewarding to experience.",
+    "name": "Justin Pollock",
+    "role": "Founder, The Narrow Fairway",
+    "image": {
+      "src": "media/img/quote-band.jpg",
+      "width": 1600,
+      "height": 897,
+      "alt": "Two golfers on a sunlit tee box, one addressing the ball while the other looks on."
+    }
+  },
+  "privacy": {
+    "heading": "Privacy notice",
+    "updated": "November 24, 2026",
+    "sections": [
+      {
+        "h": "What we collect",
+        "p": [
+          "When you register, we ask for your name, email address, and age. You can also choose to share your golf handicap, a phone number, and your city or town. We don’t ask for payment details, your street address, or your faith background."
+        ]
+      },
+      {
+        "h": "How we use it",
+        "p": [
+          "We use your details only to contact you about The Narrow Fairway and to plan groups and locations for the season. Your phone number, if you give it, is only for urgent event-related contact."
+        ]
+      },
+      {
+        "h": "Where it’s kept",
+        "p": [
+          "Registrations are saved to a private Google Sheet that only the organizers can open. The form sends your details to that Sheet through Google Apps Script, so Google stores the data on our behalf."
+        ]
+      },
+      {
+        "h": "Who sees it",
+        "p": [
+          "Only the organizers of The Narrow Fairway. We don’t sell your details or share them with anyone else."
+        ]
+      },
+      {
+        "h": "Your choices",
+        "p": [
+          "You can ask us to show you, correct, or delete your details at any time by emailing {contact}."
+        ]
+      },
+      {
+        "h": "Age",
+        "p": [
+          "The Narrow Fairway is for men ages 16 and up. We don’t accept registrations from anyone younger than 16."
+        ]
+      },
+      {
+        "h": "This website",
+        "p": [
+          "This site doesn’t use advertising or tracking cookies. If you pause a video, your browser remembers that choice until you close the tab."
+        ]
+      },
+      {
+        "h": "Changes",
+        "p": [
+          "If we change how we use your details, we’ll update this page and the date at the top."
+        ]
+      }
+    ]
+  }
+}
